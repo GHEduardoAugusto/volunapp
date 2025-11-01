@@ -47,6 +47,15 @@
         android:text="Login" />
 
     <TextView
+        android:id="@+id/link_resetPassord"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="Esqueceu a sua senha? Click AQUI!"
+        android:textSize="16dip" />
+
+    <TextView
         android:id="@+id/link_signup"
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
